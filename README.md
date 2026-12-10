@@ -1,10 +1,12 @@
-# Redes Associativas, Competitivas e Auto-Organizáveis
+# Redes Clássicas
 
 Atividade 2 da disciplina de **Redes Neurais** – Universidade Estadual do Ceará (UECE).
 
-Implementação manual, só com **NumPy, Pandas e Matplotlib**, de seis arquiteturas clássicas de redes neurais, cada uma testada em um dataset sintético próprio.
+**Autor:** Francisco Cláudio da Silva Sena Filho
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/f-claudiosena/Redes-Associativas-Competitivas-e-Auto-Organizaveis/blob/main/Atividade2_Redes_Associativas_Competitivas.ipynb)
+Implementação manual, só com **NumPy, Pandas e Matplotlib**, de seis arquiteturas clássicas de redes neurais (associativas, competitivas e auto-organizáveis), cada uma testada em um dataset sintético próprio.
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/f-claudiosena/Redes-Classicas/blob/main/Atividade2_Redes_Associativas_Competitivas.ipynb)
 
 ## Conteúdo
 
