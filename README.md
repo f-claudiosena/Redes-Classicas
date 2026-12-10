@@ -19,7 +19,7 @@ O notebook [`Atividade2_Redes_Associativas_Competitivas.ipynb`](Atividade2_Redes
 | **ART1** | imagens binárias 5×5 | competição, teste de vigilância, reset, ressonância, criação de categorias, efeito de ρ, estabilidade-plasticidade |
 | **Counterpropagation** | pares x → (sen x, cos x) | camada competitiva (Kohonen), camada de associação (outstar), efeito do número de neurônios |
 
-No final há uma tabela comparativa entre os modelos: paradigma, supervisão, competição, recorrência, memória, objetivo e tipo de dado. Ela é seguida da discussão sobre minimização de energia, memória associativa, competição, auto-organização e aprendizado supervisionado.
+No final há uma tabela comparativa entre os modelos: paradigma, supervisão, competição, recorrência, memória, objetivo e tipo de dado.
 
 ## Como executar
 
